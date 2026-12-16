@@ -1,0 +1,13 @@
+# build output (SASM / nasm + gcc)
+*.o
+*.obj
+*.exe
+*.lst
+numeric_inspector
+
+# editor / OS junk
+*~
+*.swp
+.DS_Store
+.vscode/
+.idea/
