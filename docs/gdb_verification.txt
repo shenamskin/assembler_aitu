@@ -1,0 +1,34 @@
+=== Breakpoint 1: after Part B Task 1 (values loaded into registers) ===
+rax            0x2a                42
+rcx            0x1234              4660
+rdx            0x12345678          305419896
+rsi            0x1122334455667788  1234605616436508552
+r8             0x7d                125
+r9             0x8                 8
+
+=== qword_value bytes in memory (little-endian) ===
+0x555555558017 <qword_value>:	0x88	0x77	0x66	0x55	0x44	0x33	0x22	0x11
+
+=== signed_number bytes in memory ===
+0x55555555802f <signed_number>:	0xdb	0xff	0xff	0xff	0xff	0xff	0xff	0xff
+
+
+=== Breakpoint 2: right after DIV ===
+rax            0xf                 15
+rdx            0x5                 5
+
+
+=== Breakpoint 3: right after signed ADD ===
+r11            0xffffffffffffffe3  -29
+
+
+=== Breakpoint 4: end of program (memory in .bss) ===
+0x555555558040 <copy_byte>:	0x000000000000002a	0x0000000000001234
+0x555555558050 <copy_dword>:	0x0000000012345678	0x1122334455667788
+0x555555558060 <copy_first>:	0x000000000000007d	0x0000000000000008
+0x555555558070 <copies_ok>:	0x0000000000000001
+
+0x555555558078 <sum_result>:	133	117
+0x555555558088 <product_result>:	1000	15
+0x555555558098 <remainder_result>:	5	-29
+0x5555555580a8 <scaled_result>:	375
